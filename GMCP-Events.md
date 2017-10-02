@@ -1,5 +1,3 @@
-# GMCP Events
-
 ## Character
 
 On sign in the general character information will be sent.
