@@ -42,3 +42,15 @@ Room.Info {
   "description": "The great room of the bandit hideout."
 }
 ```
+
+## Room.Players.Add (todo)
+
+```
+Room.Players.Add {"name": "Player", "id": 3}
+```
+
+## Room.Players.Remove (todo)
+
+```
+Room.Players.Remove {"name": "Player", "id": 3}
+```
