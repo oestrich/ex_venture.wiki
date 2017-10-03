@@ -43,14 +43,14 @@ Room.Info {
 }
 ```
 
-## Room.Players.Add (todo)
+## Room.Characters.Enter
 
 ```
-Room.Players.Add {"name": "Player", "id": 3}
+Room.Characters.Enter {"type": "player", "name": "Player", "id": 3}
 ```
 
-## Room.Players.Remove (todo)
+## Room.Characters.Leave
 
 ```
-Room.Players.Remove {"name": "Player", "id": 3}
+Room.Characters.Leave {"type": "player", "name": "Player", "id": 3}
 ```
