@@ -66,3 +66,9 @@ Target.Character {"type": "player", "name": "Player", "id": 3}
 ```
 Target.Clear {}
 ```
+
+## Zone.Map
+
+```
+Zone.Map {"map": "..."}
+```
