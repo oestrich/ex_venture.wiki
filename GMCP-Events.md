@@ -54,3 +54,15 @@ Room.Characters.Enter {"type": "player", "name": "Player", "id": 3}
 ```
 Room.Characters.Leave {"type": "player", "name": "Player", "id": 3}
 ```
+
+## Target.Character
+
+```
+Target.Character {"type": "player", "name": "Player", "id": 3}
+```
+
+## Target.Clear
+
+```
+Target.Clear {}
+```
